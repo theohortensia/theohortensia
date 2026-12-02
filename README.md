@@ -1,37 +1,39 @@
 # Théo Hortensia
 
-Élève-ingénieur en 2ᵉ année à **N7** (ENSEEIHT, INP Toulouse), filière Sciences du Numérique.
+[Version française](README.fr.md)
 
-Après une prépa PSI, j'ai choisi l'ingénierie du numérique pour sa diversité : informatique, réseaux et télécoms, calcul scientifique et machine learning. Ce qui m'intéresse le plus, c'est d'appliquer la data et l'IA à des problèmes concrets, avec une base solide en réseaux.
+Second-year engineering student at **N7** (ENSEEIHT, INP Toulouse), in the Digital Sciences program.
 
-En parallèle, je co-fonde **Major** et je réalise des sites web pour des commerçants.
+After two years of preparatory classes (PSI track), I chose digital engineering for its range: computer science, networks and telecommunications, scientific computing and machine learning. What interests me most is applying data and AI to concrete problems, on top of a solid networking foundation.
+
+On the side, I co-founded **Major** and build websites for local businesses.
 
 [Portfolio](https://theohortensia.github.io/portfolio/)
 
 ---
 
-## Entrepreneuriat
+## Entrepreneurship
 
-**[Major](https://major-cpge.fr)** : plateforme de révision pour les élèves de prépa. Les élèves saisissent leurs notes, le site repère leurs points faibles chapitre par chapitre, puis propose des flashcards en répétition espacée. Micro-entreprise co-fondée avec un étudiant en data science.
+**[Major](https://major-cpge.fr)** — A revision platform for French preparatory-class students. Students enter their grades, the site pinpoints their weak spots chapter by chapter, then offers spaced-repetition flashcards. A micro-business co-founded with a data science student.
 
-## Calcul scientifique & data
+## Scientific computing & data
 
-**Décomposition de tenseurs** : Tucker, HOSVD et SVD randomisée, en Julia.
+**Tensor decomposition** — Tucker, HOSVD and randomized SVD, in Julia.
 
-## Systèmes & logiciel
+## Systems & software
 
-**[Projet ASTRA](https://github.com/SkymixIII/Projet-Astra)** : jeu de gestion de colonie spatiale en 3D (Java, JavaFX, Gradle), projet Scrum à 8. J'ai écrit les tests unitaires JUnit et les rapports en LaTeX.
+**[Projet ASTRA](https://github.com/SkymixIII/Projet-Astra)** — A 3D space colony management game (Java, JavaFX, Gradle), built by a team of 8 using Scrum. I wrote the JUnit unit tests and the LaTeX reports.
 
-**minishell** : shell UNIX en C avec pipes, redirections, signaux et gestion de sessions.
+**minishell** — A UNIX shell in C with pipes, redirections, signal handling and session management.
 
 ---
 
-## Technologies
+## Tech
 
 Python · Julia · C · Java · MATLAB · Git · Linux · Vercel
 
 ---
 
-Je recherche un **stage de 2 mois minimum en data science / IA ou en réseaux / télécoms**, à partir du **1ᵉʳ juin 2027**. Disponible à Nice, Cannes, Valence, ou ailleurs.
+Looking for an **internship of at least 2 months in data science / AI or networks / telecoms**, starting **June 1, 2027**. Available in Nice, Cannes, Valence, or elsewhere.
 
 [LinkedIn](https://www.linkedin.com/in/th%C3%A9o-hortensia-b4340929b) · [theohortensia.06@gmail.com](mailto:theohortensia.06@gmail.com)
