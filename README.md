@@ -18,7 +18,7 @@ On the side, I co-founded **Major** and build websites for local businesses.
 
 ## Scientific computing & data
 
-**Tensor decomposition** — Tucker, HOSVD and randomized SVD, in Julia.
+**[Randomized linear algebra](https://github.com/theohortensia/randomized-linear-algebra)** — Haar-distributed random matrices validated against random matrix theory, and my own QR with column pivoting benchmarked on randomized matrices. Julia, built in pairs with Victoire Gonnet.
 
 ## Systems & software
 
