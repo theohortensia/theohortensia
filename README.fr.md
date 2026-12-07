@@ -18,7 +18,7 @@ En parallèle, je co-fonde **Major** et je réalise des sites web pour des comme
 
 ## Calcul scientifique & data
 
-**[Algèbre linéaire randomisée](https://github.com/theohortensia/randomized-linear-algebra)** : matrices aléatoires de Haar validées avec la théorie des matrices aléatoires, et mon propre QR avec pivotage de colonnes testé sur des matrices randomisées. En Julia, en binôme avec Victoire Gonnet.
+**[Algèbre linéaire randomisée](https://github.com/theohortensia/randomized-linear-algebra)** : matrices aléatoires de Haar validées avec la théorie des matrices aléatoires, et mon propre QR avec pivotage de colonnes testé sur des matrices randomisées. Puis approximation de tenseurs de bas rang (Tucker, HOSVD) et variante randomisée. En Julia, en binôme avec Victoire Gonnet.
 
 ## Systèmes & logiciel
 
